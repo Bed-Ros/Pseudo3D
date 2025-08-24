@@ -1,0 +1,11 @@
+{
+  "WindowHeight": 720,
+  "WindowWidth": 1280,
+  "MazeHeight": 50,
+  "MazeWight": 100,
+  "PlayerFov": 90,
+  "PlayerStepSize": 0.02,
+  "PlayerRunSize": 0.04,
+  "PlayerMaxViewDistance": 15,
+  "MouseSensitivity": 2
+}

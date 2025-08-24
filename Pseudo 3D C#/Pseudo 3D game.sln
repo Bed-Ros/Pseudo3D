@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pseudo 3D game", "Pseudo 3D game.csproj", "{420C11A7-B8DB-4E4A-B25C-A5B93702ABCF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{420C11A7-B8DB-4E4A-B25C-A5B93702ABCF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{420C11A7-B8DB-4E4A-B25C-A5B93702ABCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{420C11A7-B8DB-4E4A-B25C-A5B93702ABCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{420C11A7-B8DB-4E4A-B25C-A5B93702ABCF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1DC5B1C0-DA4C-4220-A8CC-447595A09C15}
+	EndGlobalSection
+EndGlobal
